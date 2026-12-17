@@ -1,6 +1,6 @@
 # Internship Deliverable Tracker
 
-**Arab Muhammad · Flexisub frontend internship · Week 6, Intro to React**
+**Rabiu Imam Muhammad · FlexiSAF frontend internship · Week 6, Intro to React**
 
 This single-page React app helps interns track their weekly work. It starts with three sample Week 6 deliverables so you can try the controls immediately.
 
@@ -41,4 +41,4 @@ Open the local URL printed by Vite. Use `npm run build` to generate the producti
 
 Import the GitHub repository into Vercel using the Vite framework preset. Vercel installs the dependencies and runs the build. Once deployed, add the public site URL near the top of this README.
 
-Learning resources: [React documentation](https://react.dev/learn) and [Scrimba](https://scrimba.com/). Header photography is served by Unsplash.
+Learning resources: [React documentation](https://react.dev/learn) and [Scrimba](https://scrimba.com/).
